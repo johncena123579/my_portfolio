@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Phạm Phong Phú | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font chữ từ Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Icon từ FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Thanh điều hướng -->
+    <nav id="navbar">
+        <div class="logo">&lt;PhuNguyen/&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="hero">
+        <div class="hero-content">
+            <p class="greeting">Xin chào, mình là</p>
+            <h1>Nguyễn Phạm Phong Phú</h1>
+            <h2 class="typing-text">Sinh viên Khoa học Máy tính @ IUH <span class="cursor">|</span></h2>
+            <p class="summary">
+                Định hướng trở thành Kỹ sư Phần mềm. Đam mê xây dựng các tựa game tương tác và phát triển mô hình Trí tuệ Nhân tạo.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Xem Dự án</a>
+                <a href="https://github.com/" target="_blank" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kỹ năng chuyên môn -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Tech Stack & Tools</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fas fa-gamepad icon"></i>
+                <h3>Game Development</h3>
+                <p>C#, Unity Engine, IK Multimedia, Unity Asset Store.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-brain icon"></i>
+                <h3>AI & Computer Vision</h3>
+                <p>Python, OpenCV, Xây dựng & Dán nhãn dữ liệu trên CVAT.ai.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-cloud icon"></i>
+                <h3>Cloud & Infrastructure</h3>
+                <p>Amazon Web Services (AWS), JetBrains IDEs, Git/GitHub.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dự án tiêu biểu -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span>Unity</span><span>C#</span><span>itch.io</span>
+                    </div>
+                    <h3>Indie Game Project</h3>
+                    <p>Thiết kế và phát triển hoàn thiện một tựa game độc lập. Tối ưu hóa vòng lặp game, quản lý bộ nhớ và triển khai asset lên Unity Asset Store.</p>
+                    <div class="project-links">
+                        <a href="#" class="link"><i class="fas fa-external-link-alt"></i> Chơi thử trên itch.io</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span>Python</span><span>CVAT.ai</span><span>AWS</span>
+                    </div>
+                    <h3>Computer Vision Pipeline</h3>
+                    <p>Xây dựng luồng dữ liệu hình ảnh, thực hiện data labeling với CVAT.ai, huấn luyện mô hình nhận diện và triển khai API dự đoán qua AWS.</p>
+                    <div class="project-links">
+                        <a href="#" class="link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span>UI/UX</span><span>Figma</span><span>Payhip</span>
+                    </div>
+                    <h3>Software Theme Design</h3>
+                    <p>Tự thiết kế giao diện tương tác và software theme. Đóng gói sản phẩm kỹ thuật số hoàn chỉnh và phân phối qua nền tảng Payhip.</p>
+                    <div class="project-links">
+                        <a href="#" class="link"><i class="fas fa-external-link-alt"></i> Xem trên Payhip</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact">
+        <h2>Kết nối với mình</h2>
+        <p>Mình luôn sẵn sàng cho các cơ hội thực tập và công việc mới.</p>
+        <div class="social-links">
+            <a href="mailto:email-cua-ban@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <p class="copyright">© 2026 Designed & Built by Nguyễn Phạm Phong Phú.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
